@@ -1,0 +1,23 @@
+# Laravel / PHP
+/vendor/
+/storage/framework/cache/data/
+/public/hot
+/public/storage
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+
+# Node Modules (Hocuspocus)
+hocuspocus-server/node_modules/
+hocuspocus-server/package-lock.json
+node_modules/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

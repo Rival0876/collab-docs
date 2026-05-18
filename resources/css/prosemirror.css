@@ -1,0 +1,24 @@
+.ProseMirror {
+    position: relative;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    -webkit-font-variant-ligatures: none;
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0;
+}
+
+.ProseMirror:focus {
+    outline: none;
+}
+
+.ProseMirror p {
+    margin-bottom: 1em;
+}
+
+/* Cursor style untuk user lain */
+.ProseMirror .other-client {
+    border-left: 1px solid black;
+    margin-left: -1px;
+    margin-right: -1px;
+    box-sizing: border-box;
+}

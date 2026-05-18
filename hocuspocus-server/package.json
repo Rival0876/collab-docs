@@ -1,0 +1,22 @@
+{
+  "name": "hocuspocus-server",
+  "version": "1.0.0",
+  "description": "WebSocket Server",
+  "main": "hocuspocus-server.js",
+  "scripts": {
+    "dev": "nodemon hocuspocus-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hocuspocus/server": "^4.0.0",
+    "dotenv": "^16.0.0",
+    "mysql2": "^3.22.3",
+    "yjs": "^13.6.30"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
